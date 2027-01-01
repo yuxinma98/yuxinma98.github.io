@@ -4,7 +4,7 @@
   {{ if .Params.showBreadcrumbs | default (.Site.Params.list.showBreadcrumbs | default false) }}
     {{ partial "breadcrumbs.html" . }}
   {{ end }}
-  <h1 class="mt-0 text-2xl font-extrabold text-neutral-900 dark:text-neutral">
+  <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
     {{ .Title }}
   </h1>
 </header>
@@ -23,18 +23,9 @@
 
 {{ if .Data.Pages }}
 <section>
-  {{ if $.Params.groupByYear | default ($.Site.Params.list.groupByYear | default true) }}
-    {{ range (.Paginate (.Pages.GroupByDate "2006")).PageGroups }}
-      <h2 class="mt-12 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">
-        {{ .Key }}
-      </h2>
-      <hr class="border-dotted w-36 border-neutral-400" />
-      {{ range .Pages }}
-        {{ partial "publications/article-link.html" . }}
-      {{ end }}
-    {{ end }}
-  {{ else }}
-    {{ range (.Paginate .Pages).Pages }}
+  {{ range (.Paginate (.Pages.GroupByDate "2006")).PageGroups }}
+    <div class="pub-year max-w-prose"><span>{{ .Key }}</span></div>
+    {{ range .Pages }}
       {{ partial "publications/article-link.html" . }}
     {{ end }}
   {{ end }}

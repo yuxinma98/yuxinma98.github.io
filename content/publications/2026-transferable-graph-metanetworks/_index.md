@@ -7,7 +7,7 @@ authors:
   - "Yam Eitan"
   - "Haggai Maron"
   - "Soledad Villar"
-avenue: "arXiv preprint."
+avenue: "ICLR 2027."
 arxivUrl: "https://arxiv.org/abs/2610.00420"
 codeUrl: "https://github.com/yuxinma98/anydim-metanet"
 keywords:

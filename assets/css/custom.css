@@ -185,3 +185,20 @@
     margin-top: 0;
   }
 }
+
+/* Publications: year heading, styled like the talk cards (thin solid rule) */
+.pub-year {
+  text-align: center;
+  margin-top: 2rem;
+  padding-bottom: 0.35rem;
+  font-weight: 700;
+  color: rgba(var(--color-neutral-700), 1);
+  border-bottom: 1px solid rgba(var(--color-neutral-200), 1);
+}
+.pub-year span {
+  font-size: 1.25rem;
+}
+.dark .pub-year {
+  color: rgba(var(--color-neutral-300), 1);
+  border-color: rgba(var(--color-neutral-700), 1);
+}
