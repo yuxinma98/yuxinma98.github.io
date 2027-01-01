@@ -5,3 +5,7 @@ CLAUDE.md
 
 .talk-src/
 static/slides/
+
+# Hugo build artifacts
+.hugo_build.lock
+resources/

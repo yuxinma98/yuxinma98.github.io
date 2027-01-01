@@ -1,5 +1,6 @@
 ---
-title: "<span style='font-size: 1.3em;'>μ</span>pscaling small models: Principled warm starts and hyperparameter transfer"
+title: "μpscaling small models: Principled warm starts and hyperparameter transfer"
+titleHtml: "<span style='font-size: 1.3em;'>μ</span>pscaling small models: Principled warm starts and hyperparameter transfer"
 date: 2026-02-12
 authors:
   - "Yuxin Ma"

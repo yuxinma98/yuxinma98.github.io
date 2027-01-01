@@ -14,7 +14,7 @@
         {{ else }}
         {{ with site.GetPage (printf "/%s" (strings.TrimPrefix "/" .)) }}
           <li>
-            <a class="talk-link" href="{{ .Params.arxivUrl | default .RelPermalink }}">{{ .Title | safeHTML }}</a>
+            <a class="talk-link" href="{{ .Params.arxivUrl | default .RelPermalink }}">{{ (.Params.titleHtml | default .Title) | safeHTML }}</a>
             {{- $venue := strings.TrimSuffix "." (.Params.avenue | default "") }}
             {{- if and $venue (not (findRE `[0-9]{4}` $venue)) }}{{ $venue = printf "%s, %s" $venue (.Date.Format "2006") }}{{ end }}
             {{ with $venue }}<span class="talk-paper-venue">{{ . }}</span>{{ end }}

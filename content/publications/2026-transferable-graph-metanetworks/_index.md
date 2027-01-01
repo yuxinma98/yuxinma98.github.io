@@ -9,7 +9,7 @@ authors:
   - "Soledad Villar"
 avenue: "ICLR 2027."
 arxivUrl: "https://arxiv.org/abs/2610.00420"
-codeUrl: "https://github.com/yuxinma98/anydim-metanet"
+codeUrl: "https://github.com/yuxinma98/transferable-graph-metanetworks"
 keywords:
   - graph neural networks
   - metanetworks

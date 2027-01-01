@@ -4,7 +4,6 @@ languageDirection = "ltr"
 weight = 1
 
 title = "Yuxin's personal website"
-copyright = "Copyright 2025 Yuxin Ma."
 
 [params]
   dateFormat = "2 January 2006"
